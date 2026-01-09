@@ -1,0 +1,154 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN CARD */
+.card{
+    width: 736px;
+    height: 512px;
+    background:#ffffff;
+    border-radius:24px;
+    display:flex;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+/* LEFT */
+.left{
+    width: 50%;
+    background: linear-gradient(180deg,#7b61ff,#4b3cff);
+    padding:40px 32px;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    border-radius: 32px;
+}
+
+.left h4{
+    font-weight:500;
+    opacity:0.9;
+    margin-bottom:24px;
+}
+
+.score-circle{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    background: rgba(0,0,0,0.15);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:24px;
+}
+
+.score-circle h1{
+    font-size:48px;
+    font-weight:700;
+    line-height:1;
+}
+
+.score-circle span{
+    font-size:14px;
+    opacity:0.8;
+}
+
+.left h2{
+    font-size:22px;
+    margin-bottom:12px;
+}
+
+.left p{
+    font-size:14px;
+    opacity:0.85;
+    max-width:220px;
+}
+
+/* RIGHT */
+.right{
+    width:50%;
+    padding:40px 36px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.right h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:24px;
+}
+
+.summary{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 18px;
+    border-radius:12px;
+    font-size:14px;
+    font-weight:500;
+}
+
+.item span{
+    font-weight:600;
+}
+
+/* COLORS */
+.reaction{
+    background:#fff1f1;
+    color:#ff4d4f;
+}
+
+.memory{
+    background:#fff7e6;
+    color:#faad14;
+}
+
+.verbal{
+    background:#e6fffb;
+    color:#13c2c2;
+}
+
+.visual{
+    background:#f0f5ff;
+    color:#597ef7;
+}
+
+/* BUTTON */
+.btn{
+    margin-top:32px;
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:32px;
+    background:#2f3a55;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1f2a44;
+}
